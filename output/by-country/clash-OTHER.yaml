@@ -6,32 +6,32 @@ log-level: info
 proxies:
 - name: 🌐 其他地区 (Other) 01 - xiaohe
   type: vless
-  server: 104.26.14.111
+  server: 188.114.99.0
   port: 8443
-  uuid: 75689fde-9424-4005-aece-5718bb202b8a
+  uuid: 50414e45-4c5f-5a45-5553-07902cac71cb
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: lfk45ky1.zibayeman.com
+  servername: drzv20e4uihs.pages.dev
   network: ws
   ws-opts:
-    path: /
+    path: /stream/PANEL_ZEUS/07902cac71cb/loc-2
     headers:
-      Host: lfk45ky1.zibayeman.com
+      Host: drzv20e4uihs.pages.dev
 - name: 🌐 其他地区 (Other) 02 - xiaohe
   type: vless
-  server: 172.67.74.177
-  port: 8443
-  uuid: 75689fde-9424-4005-aece-5718bb202b8a
+  server: 104.27.110.37
+  port: 443
+  uuid: 50414e45-4c5f-5a45-5553-7bac159e3b40
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: lfk45ky1.zibayeman.com
+  servername: web-app-ji3j1z.app-wuuhuw.workers.dev
   network: ws
   ws-opts:
-    path: /
+    path: /api/ws
     headers:
-      Host: lfk45ky1.zibayeman.com
+      Host: web-app-ji3j1z.app-wuuhuw.workers.dev
 proxy-groups:
 - name: PROXIES
   type: select
